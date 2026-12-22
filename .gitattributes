@@ -26,11 +26,6 @@ bindings/python/** linguist-generated
 setup.py linguist-generated
 pyproject.toml linguist-generated
 
-# Go bindings
-bindings/go/* linguist-generated
-go.mod linguist-generated
-go.sum linguist-generated
-
 # Swift bindings
 bindings/swift/** linguist-generated
 Package.swift linguist-generated
